@@ -1,0 +1,5 @@
+{
+  "name": "Mathminder",
+  "description": "An app that randomly picks mathematical problems from selected subjects (Geometry, Combinatorics, Algebra, Calculus, Number Theory, Trigonometry) with step-by-step solutions for daily study. Choose your topics and click 'Ready' to start learning!",
+  "requestFramePermissions": []
+}
